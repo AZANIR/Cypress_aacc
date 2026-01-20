@@ -1,0 +1,31 @@
+{
+  "name": "cypress-training-course",
+  "version": "1.0.0",
+  "description": "Навчальний курс з автоматизованого тестування з використанням Cypress",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress run",
+    "test:open": "cypress open",
+    "test:pom": "cypress run --spec 'cypress/e2e/POM/**/*.cy.js'",
+    "test:module1": "cypress run --spec 'cypress/e2e/01-work-with-elements/**/*.cy.js'",
+    "test:module2": "cypress run --spec 'cypress/e2e/02-validations/**/*.cy.js'",
+    "test:module3": "cypress run --spec 'cypress/e2e/03-custom-commands/**/*.cy.js'",
+    "test:module4": "cypress run --spec 'cypress/e2e/04-chaining/**/*.cy.js'",
+    "test:module5": "cypress run --spec 'cypress/e2e/05-page-object-model/**/*.cy.js'"
+  },
+  "keywords": [
+    "cypress",
+    "testing",
+    "automation",
+    "e2e",
+    "training"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "cypress": "^13.6.0",
+    "@badeball/cypress-cucumber-preprocessor": "^20.0.0",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.0"
+  },
+  "cypress-cucumber-preprocessor": {}
+}

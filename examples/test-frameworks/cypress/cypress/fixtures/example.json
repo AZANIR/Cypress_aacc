@@ -1,0 +1,16 @@
+{
+  "user": {
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "currentAddress": "123 Main Street, City, Country",
+    "permanentAddress": "456 Oak Avenue, City, Country"
+  },
+  "testData": {
+    "textBox": {
+      "fullName": "Test User",
+      "email": "test@example.com",
+      "currentAddress": "Test Current Address",
+      "permanentAddress": "Test Permanent Address"
+    }
+  }
+}
